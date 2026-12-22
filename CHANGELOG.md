@@ -1,12 +1,33 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `phil/fonts-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
-## 0.1.1-alpha - 2026-11-18
+## 0.1.2-alpha - 2026-12-22
 
-The next version is 0.1.1-alpha.
+### Changed
+
+- The development requirements accept `phil/media-bundle` 0.3, the minor version of its main branch and no earlier one,
+  so that the package installs on its own beside that bundle.
+- The development requirements ask for the latest minor of each dependency (`twig/twig` 3.31).
+- The development requirements take `twig/twig` 3.31.1 or later, which fixes the advisories of its sandbox published on
+  2026-11-24.
+- The development requirements accept `phil/media-bundle` 0.5, the minor version of its main branch, as well as 0.4.
+- The development requirements accept `phil/media-bundle` 0.6, the minor version its main branch opens, as well as
+  0.4 and 0.5.
+- The development requirements take `phil/paged-media` 0.2, the minor version published on 2026-12-16, and no earlier
+  one.
+
+### Security
+
+- Refuses `twig/twig` before 3.32.1 when installed: the security release of Twig of 2026-12-21 fixes the advisories on
+  the earlier versions, which are no longer accepted. The advisories fixed: `CVE-2026-156287` (high), `CVE-2026-156288`,
+  `CVE-2026-156285` and `CVE-2026-156286`.
+
+## 0.1.1-alpha - 2026-11-18
 
 ### Changed
 
