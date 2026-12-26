@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=a74b546a7c6bc89c67dacd1625e0e871a1bfac7940af8ef3588aee129f0ac233 -->
+<!-- phil-dev source-sha256=1a6b4eece2bbdd2a90798c13044004b2244089bf0bd490f88ef8518bb39cd26b -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,13 @@
 Tous les changements notables de `phil/fonts-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.3-alpha - 2026-12-26
+
+### Sécurité
+
+- Refuse `phil/media-bundle` avant la 0.8.0-alpha, sa dernière version de sécurité, quand il est installé ; les versions
+  antérieures ne sont plus acceptées.
 
 ## 0.1.2-alpha - 2026-12-22
 
