@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=1a6b4eece2bbdd2a90798c13044004b2244089bf0bd490f88ef8518bb39cd26b -->
+<!-- phil-dev source-sha256=b3dfb36d9fcd68ca78a943b01a883816c66c252b92d07b7af0312ac303024453 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,18 @@
 Tous les changements notables de `phil/fonts-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.4-alpha - 2027-01-01
+
+### Modifié
+
+- Les dépendances de développement acceptent `phil/media-bundle` 0.9, la version mineure qu'ouvre sa branche principale,
+  ainsi que 0.8.
+
+### Corrigé
+
+- Dans un processus qui reste ouvert, comme un consommateur Messenger, le catalogue est relu à chaque requête ou
+  message : une police remplacée gardait sa licence et ses droits d'intégration jusqu'au redémarrage.
 
 ## 0.1.3-alpha - 2026-12-26
 
